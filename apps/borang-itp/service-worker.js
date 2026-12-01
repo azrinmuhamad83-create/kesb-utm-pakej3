@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_NAME = "kesb-utm-itp-v1";
+const CACHE_NAME = "kesb-utm-itp-v2";
 const APP_FILES = [
   "./",
   "./index.html",

@@ -12,12 +12,26 @@ const FIELD_DEFINITIONS = [
   { key: "titik", label: "Titik pemeriksaan (H/W/R)", kind: "select" },
   { key: "kontraktor", label: "Kontraktor / wakil pemeriksa", kind: "text" },
   { key: "so_perunding", label: "S.O. / perunding", kind: "text" },
-  { key: "pemeriksaan_bersama_so", label: "Pemeriksaan bersama S.O.", kind: "checkbox", wide: true },
+  { key: "bersama_so", label: "Pemeriksaan bersama S.O.", kind: "select-so" },
   { key: "catatan", label: "Catatan", kind: "textarea", wide: true },
+];
+
+const UJIAN_FIELDS = [
+  { key: "bahan", label: "Bahan" },
+  { key: "ujian", label: "Ujian" },
+  { key: "standard", label: "Standard" },
+  { key: "kekerapan", label: "Kekerapan" },
+  { key: "makmal", label: "Makmal" },
+];
+const SO_OPTIONS = [
+  ["Tidak", "Tidak (pemeriksaan dalaman KESB)"],
+  ["Ya", "Ya (pemeriksaan bersama S.O.)"],
+  ["RFA", "RFA (kelulusan bahan / shop drawing)"],
 ];
 
 const tradeList = document.querySelector("#trade-list");
 const projectName = document.querySelector("#project-name");
+const ujianList = document.querySelector("#ujian-list");
 const statusMessage = document.querySelector("#save-status");
 const filePicker = document.querySelector("#file-picker");
 let data = { projek: DEFAULT_PROJECT, itp: [], ujian_bahan: [] };
@@ -43,6 +57,20 @@ function saveDraft(message) {
   }
 }
 
+// Format lama guna kotak tanda (pemeriksaan_bersama_so); format semasa guna bersama_so: Ya / Tidak / RFA.
+function normalise(value) {
+  if (!Array.isArray(value.ujian_bahan)) value.ujian_bahan = [];
+  value.itp.forEach((trade) => {
+    trade.aktiviti.forEach((activity) => {
+      if ("pemeriksaan_bersama_so" in activity) {
+        if (!("bersama_so" in activity)) activity.bersama_so = activity.pemeriksaan_bersama_so ? "Ya" : "Tidak";
+        delete activity.pemeriksaan_bersama_so;
+      }
+    });
+  });
+  return value;
+}
+
 function isValidData(value) {
   const isObject = (item) => item !== null && typeof item === "object" && !Array.isArray(item);
   return isObject(value) &&
@@ -59,8 +87,8 @@ function isValidData(value) {
         if ("titik" in activity && (typeof activity.titik !== "string" || !/^[HWR]$/i.test(activity.titik))) {
           return false;
         }
-        return !("pemeriksaan_bersama_so" in activity) ||
-          typeof activity.pemeriksaan_bersama_so === "boolean";
+        if ("pemeriksaan_bersama_so" in activity && typeof activity.pemeriksaan_bersama_so !== "boolean") return false;
+        return !("bersama_so" in activity) || SO_OPTIONS.some(([key]) => key === activity.bersama_so);
       });
     }) &&
     (value.ujian_bahan === undefined ||
@@ -80,7 +108,7 @@ function loadSavedDraft() {
   try {
     const parsed = JSON.parse(saved);
     if (!isValidData(parsed)) throw new Error("Struktur draf tidak sah.");
-    data = parsed;
+    data = normalise(parsed);
     setStatus("Draf terdahulu dimuatkan daripada pelayar ini.", false);
   } catch (error) {
     setStatus(`Draf tersimpan tidak dapat dimuatkan: ${error.message}`, true);
@@ -90,7 +118,7 @@ function loadSavedDraft() {
 function makeLabeledField(definition, tradeIndex, activityIndex, activity) {
   const wrapper = createElement(
     "label",
-    `field${definition.wide ? " field-wide" : ""}${definition.kind === "checkbox" ? " field-checkbox" : ""}`
+    `field${definition.wide ? " field-wide" : ""}`
   );
   const caption = createElement("span", "", definition.label);
   let control;
@@ -110,19 +138,21 @@ function makeLabeledField(definition, tradeIndex, activityIndex, activity) {
       option.textContent = label;
       control.append(option);
     });
-  } else if (definition.kind === "checkbox") {
-    control = document.createElement("input");
-    control.type = "checkbox";
-    control.checked = activity[definition.key] === true;
+  } else if (definition.kind === "select-so") {
+    control = document.createElement("select");
+    SO_OPTIONS.forEach(([value, label]) => {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = label;
+      control.append(option);
+    });
   } else {
     control = document.createElement("input");
     control.type = "text";
     if (definition.required) control.required = true;
   }
 
-  if (definition.kind !== "checkbox") {
-    control.value = activity[definition.key] ?? (definition.key === "titik" ? "R" : "");
-  }
+  control.value = activity[definition.key] ?? (definition.key === "titik" ? "R" : definition.key === "bersama_so" ? "Tidak" : "");
   control.dataset.tradeIndex = String(tradeIndex);
   control.dataset.activityIndex = String(activityIndex);
   control.dataset.field = definition.key;
@@ -132,6 +162,7 @@ function makeLabeledField(definition, tradeIndex, activityIndex, activity) {
 
 function render() {
   projectName.value = data.projek;
+  renderUjian();
   tradeList.replaceChildren();
 
   if (data.itp.length === 0) {
@@ -159,6 +190,14 @@ function render() {
     removeTrade.dataset.action = "remove-trade";
     removeTrade.dataset.tradeIndex = String(tradeIndex);
     header.append(title, tradeField, removeTrade);
+    const pelaksanaField = createElement("label", "field");
+    const pelaksanaInput = document.createElement("input");
+    pelaksanaInput.type = "text";
+    pelaksanaInput.value = trade.pelaksana ?? "";
+    pelaksanaInput.placeholder = "Contoh: Pasukan dalaman KESB (ketua: Ahmad)";
+    pelaksanaInput.dataset.tradePelaksana = String(tradeIndex);
+    pelaksanaField.append(createElement("span", "", "Pelaksana"), pelaksanaInput);
+    header.after(pelaksanaField);
     card.append(header, createElement("h3", "activities-heading", "Aktiviti pemeriksaan"));
 
     trade.aktiviti.forEach((activity, activityIndex) => {
@@ -189,6 +228,33 @@ function render() {
   });
 }
 
+function renderUjian() {
+  ujianList.replaceChildren();
+  data.ujian_bahan.forEach((row, index) => {
+    const card = createElement("section", "activity-card");
+    const head = createElement("div", "activity-header");
+    head.append(createElement("h4", "", `Ujian ${index + 1}`));
+    const remove = createElement("button", "button button-link-danger", "Padam ujian");
+    remove.type = "button";
+    remove.dataset.action = "remove-ujian";
+    remove.dataset.ujianIndex = String(index);
+    head.append(remove);
+    const grid = createElement("div", "field-grid");
+    UJIAN_FIELDS.forEach((definition) => {
+      const label = createElement("label", "field");
+      const input = document.createElement("input");
+      input.type = "text";
+      input.value = row[definition.key] ?? "";
+      input.dataset.ujianIndex = String(index);
+      input.dataset.ujianField = definition.key;
+      label.append(createElement("span", "", definition.label), input);
+      grid.append(label);
+    });
+    card.append(head, grid);
+    ujianList.append(card);
+  });
+}
+
 function newActivity() {
   return {
     aktiviti: "",
@@ -199,7 +265,7 @@ function newActivity() {
     titik: "R",
     kontraktor: "",
     so_perunding: "",
-    pemeriksaan_bersama_so: false,
+    bersama_so: "Tidak",
     catatan: "",
   };
 }
@@ -238,8 +304,7 @@ filePicker.addEventListener("change", async () => {
       throw new Error("Fail mesti mengandungi projek (teks) dan itp (senarai trade serta aktiviti).");
     }
     if (!window.confirm("Import akan menggantikan draf semasa. Teruskan?")) return;
-    data = parsed;
-    if (!Array.isArray(data.ujian_bahan)) data.ujian_bahan = [];
+    data = normalise(parsed);
     render();
     saveDraft("Data JSON berjaya diimport dan draf disimpan.");
   } catch (error) {
@@ -254,10 +319,32 @@ projectName.addEventListener("input", () => {
   saveDraft();
 });
 
+document.querySelector("#add-ujian").addEventListener("click", () => {
+  data.ujian_bahan.push({ bahan: "", ujian: "", standard: "", kekerapan: "", makmal: "" });
+  renderUjian();
+  saveDraft();
+});
+
+ujianList.addEventListener("input", (event) => {
+  const control = event.target;
+  if (control.dataset.ujianField === undefined) return;
+  data.ujian_bahan[Number(control.dataset.ujianIndex)][control.dataset.ujianField] = control.value;
+  saveDraft();
+});
+
+ujianList.addEventListener("click", (event) => {
+  const button = event.target.closest("button[data-action='remove-ujian']");
+  if (!button || !window.confirm("Padam ujian ini?")) return;
+  data.ujian_bahan.splice(Number(button.dataset.ujianIndex), 1);
+  renderUjian();
+  saveDraft();
+});
+
 tradeList.addEventListener("input", (event) => {
   const control = event.target;
-  if (control.type === "checkbox") return;
-  if (control.dataset.tradeName !== undefined) {
+  if (control.dataset.tradePelaksana !== undefined) {
+    data.itp[Number(control.dataset.tradePelaksana)].pelaksana = control.value;
+  } else if (control.dataset.tradeName !== undefined) {
     data.itp[Number(control.dataset.tradeName)].trade = control.value;
   } else if (control.dataset.field) {
     const activity = data.itp[Number(control.dataset.tradeIndex)].aktiviti[Number(control.dataset.activityIndex)];
@@ -272,7 +359,7 @@ tradeList.addEventListener("change", (event) => {
   const control = event.target;
   if (!control.dataset.field) return;
   const activity = data.itp[Number(control.dataset.tradeIndex)].aktiviti[Number(control.dataset.activityIndex)];
-  activity[control.dataset.field] = control.type === "checkbox" ? control.checked : control.value;
+  activity[control.dataset.field] = control.value;
   saveDraft();
 });
 
