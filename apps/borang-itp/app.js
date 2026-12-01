@@ -215,7 +215,14 @@ function render() {
       FIELD_DEFINITIONS.forEach((definition) => {
         fields.append(makeLabeledField(definition, tradeIndex, activityIndex, activity));
       });
-      activityCard.append(activityHeader, fields);
+      const rekodButton = createElement("button", "button button-secondary", "Rekod pemeriksaan & foto");
+      rekodButton.type = "button";
+      rekodButton.dataset.action = "rekod";
+      rekodButton.dataset.tradeIndex = String(tradeIndex);
+      rekodButton.dataset.activityIndex = String(activityIndex);
+      const rekodBadge = createElement("span", "rekod-badge");
+      rekodBadge.dataset.rekodRef = `${tradeIndex + 1}.${activityIndex + 1}`;
+      activityCard.append(activityHeader, fields, rekodButton, rekodBadge);
       card.append(activityCard);
     });
 
@@ -367,6 +374,10 @@ tradeList.addEventListener("click", (event) => {
   const button = event.target.closest("button[data-action]");
   if (!button) return;
   const tradeIndex = Number(button.dataset.tradeIndex);
+  if (button.dataset.action === "rekod") {
+    window.bukaRekod(data, tradeIndex, Number(button.dataset.activityIndex));
+    return;
+  }
   if (button.dataset.action === "add-activity") {
     data.itp[tradeIndex].aktiviti.push(newActivity());
   } else if (button.dataset.action === "remove-activity") {
@@ -392,3 +403,4 @@ if ("serviceWorker" in navigator && window.location.protocol !== "file:") {
 
 loadSavedDraft();
 render();
+if (window.segarBadgeRekod) window.segarBadgeRekod();
