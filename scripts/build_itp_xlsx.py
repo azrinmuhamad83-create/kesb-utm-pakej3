@@ -75,7 +75,8 @@ def main():
                 "Pemeriksaan bersama S.O.", "Catatan"],
                [6, 40, 35, 22, 18, 20, 8, 18, 18, 20, 25])
     for t_no, trade in enumerate(data.get("itp", []), start=1):
-        ws.append([t_no, trade["trade"].upper()])
+        ws.append([t_no, trade["trade"].upper()
+                   + (f" – PELAKSANA: {trade['pelaksana']}" if trade.get("pelaksana") else "")])
         style_row(ws, TRADE_FILL)
         ws.cell(ws.max_row, 2).font = Font(bold=True)
         for a_no, a in enumerate(trade.get("aktiviti", []), start=1):
@@ -83,8 +84,9 @@ def main():
             ws.append([f"{t_no}.{a_no}", a.get("aktiviti", ""), a.get("kriteria", ""), a.get("rujukan", ""),
                        a.get("kekerapan", ""), a.get("rekod", ""), point, a.get("kontraktor", ""),
                        a.get("so_perunding", ""),
-                       ("Ya" if a["pemeriksaan_bersama_so"] else "Tidak")
-                       if "pemeriksaan_bersama_so" in a else "",
+                       a["bersama_so"] if "bersama_so" in a else
+                       (("Ya" if a["pemeriksaan_bersama_so"] else "Tidak")
+                        if "pemeriksaan_bersama_so" in a else ""),
                        a.get("catatan", "")])
             style_row(ws, HOLD_FILL if point == "H" else None)
             ws.cell(ws.max_row, 7).alignment = Alignment(horizontal="center", vertical="top")

@@ -1,11 +1,12 @@
 "use strict";
 
-const CACHE_NAME = "kesb-utm-itp-v1";
+const CACHE_NAME = "kesb-utm-itp-v3";
 const APP_FILES = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
+  "./rekod.js",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

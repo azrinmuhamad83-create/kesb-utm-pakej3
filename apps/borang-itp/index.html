@@ -55,10 +55,49 @@
 
       <section id="trade-list" class="trade-list" aria-label="Senarai trade dan aktiviti ITP"></section>
 
+      <section class="trade-card" aria-labelledby="ujian-heading">
+        <h2 id="ujian-heading">Ujian bahan</h2>
+        <div id="ujian-list"></div>
+        <button id="add-ujian" class="button button-add-activity" type="button">+ Tambah ujian bahan</button>
+      </section>
+
+      <dialog id="rekod-dialog" class="rekod-dialog">
+        <form id="rekod-form" method="dialog">
+          <h2 id="rekod-title">Rekod pemeriksaan</h2>
+          <p id="rekod-aktiviti" class="intro"></p>
+          <section id="rekod-senarai" aria-label="Rekod terdahulu"></section>
+          <h3>Rekod baharu</h3>
+          <label class="field"><span>Tarikh &amp; masa</span><input id="rekod-masa" type="datetime-local" required></label>
+          <label class="field"><span>Lokasi / ruang</span><input id="rekod-lokasi" type="text" placeholder="Contoh: N28 Aras 2, Makmal 3" required></label>
+          <label class="field"><span>Keputusan</span>
+            <select id="rekod-keputusan">
+              <option value="Lulus">Lulus</option>
+              <option value="Lulus bersyarat">Lulus bersyarat</option>
+              <option value="Gagal">Gagal</option>
+            </select></label>
+          <label class="field"><span>Catatan</span><textarea id="rekod-nota" rows="2"></textarea></label>
+          <label class="field"><span>Foto bukti (wajib sebelum Lulus)</span>
+            <input id="rekod-foto" type="file" accept="image/*" capture="environment" multiple></label>
+          <div id="rekod-pratonton" class="rekod-foto-grid"></div>
+          <p id="rekod-status" class="status" role="status" aria-live="polite"></p>
+          <div class="toolbar-actions">
+            <button id="rekod-simpan" class="button button-primary" type="button">Simpan rekod</button>
+            <button id="rekod-tutup" class="button button-secondary" type="button">Tutup</button>
+          </div>
+        </form>
+      </dialog>
+
+      <section class="toolbar" aria-label="Eksport rekod pemeriksaan">
+        <div class="toolbar-actions">
+          <button id="rekod-eksport" class="button button-secondary" type="button">Muat turun semua rekod pemeriksaan (JSON)</button>
+        </div>
+      </section>
+
       <footer class="page-footer">
         <p>Fail JSON menggunakan struktur `projek`, `itp` dan `ujian_bahan` yang dibaca oleh <code>scripts/build_itp_xlsx.py</code>.</p>
       </footer>
     </main>
+    <script src="rekod.js" defer></script>
     <script src="app.js" defer></script>
   </body>
 </html>

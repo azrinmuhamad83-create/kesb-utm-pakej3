@@ -386,3 +386,13 @@ code {
     padding-inline: 9px;
   }
 }
+
+.rekod-badge { display: block; margin-top: 6px; font-size: 0.9rem; color: #145a82; }
+.rekod-dialog { width: min(560px, 94vw); max-height: 92vh; border: 0; border-radius: 14px; padding: 18px; }
+.rekod-dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+.rekod-foto-grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.rekod-foto { position: relative; }
+.rekod-foto img { width: 92px; height: 92px; object-fit: cover; border-radius: 8px; border: 1px solid #c5d3dd; }
+.rekod-foto button { position: absolute; top: 2px; right: 2px; border: 0; border-radius: 50%; width: 24px; height: 24px; background: #9b2226; color: #fff; }
+.rekod-item { border: 1px solid #d5dfe6; border-radius: 10px; padding: 8px; margin-bottom: 8px; }
+.rekod-item .gagal { color: #9b2226; font-weight: 700; }
