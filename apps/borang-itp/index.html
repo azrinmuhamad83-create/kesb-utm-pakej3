@@ -32,7 +32,8 @@
 
       <section class="toolbar" aria-label="Pengurusan data ITP">
         <div class="toolbar-actions">
-          <button id="add-trade" class="button button-primary" type="button">Tambah trade</button>
+          <button id="add-from-itp" class="button button-primary" type="button" disabled>Tambah aktiviti daripada Lampiran A</button>
+          <button id="add-trade" class="button button-secondary" type="button">Tambah trade kosong</button>
           <button id="save-draft" class="button button-secondary" type="button">Simpan draf</button>
           <button id="download-json" class="button button-secondary" type="button">Muat turun JSON</button>
           <button id="import-json" class="button button-secondary" type="button">Import JSON</button>
@@ -47,6 +48,12 @@
         Pemasangan dan penggunaan luar talian memerlukan pautan HTTPS.
       </aside>
 
+      <aside class="criteria-note">
+        <strong>Kriteria penerimaan ditetapkan daripada Lampiran A ITP Rev. 2.</strong>
+        Pilih trade dan aktiviti untuk mengisi kriteria, rujukan, kekerapan, rekod serta titik pemeriksaan.
+        Kriteria tidak boleh diubah dalam borang; penanda <code>[PERLU SAHKAN]</code> dikekalkan seperti sumber.
+      </aside>
+
       <div class="legend" aria-label="Maksud titik pemeriksaan">
         <span><strong>H</strong> — Hold point</span>
         <span><strong>W</strong> — Witness point</span>
@@ -59,6 +66,24 @@
         <p>Fail JSON menggunakan struktur `projek`, `itp` dan `ujian_bahan` yang dibaca oleh <code>scripts/build_itp_xlsx.py</code>.</p>
       </footer>
     </main>
+    <dialog id="preset-dialog" class="preset-dialog">
+      <form method="dialog">
+        <h2>Tambah aktiviti daripada Lampiran A</h2>
+        <label class="field">
+          <span>Trade</span>
+          <select id="preset-trade" required></select>
+        </label>
+        <label class="field">
+          <span>Aktiviti</span>
+          <select id="preset-activity" required></select>
+        </label>
+        <p class="dialog-note">Kriteria dan butiran ITP dimuatkan daripada Lampiran A. Aktiviti yang sama boleh ditambah lebih daripada sekali untuk ruang berlainan.</p>
+        <div class="dialog-actions">
+          <button class="button button-secondary" value="cancel">Batal</button>
+          <button class="button button-primary" value="add">Tambah aktiviti</button>
+        </div>
+      </form>
+    </dialog>
     <script src="app.js" defer></script>
   </body>
 </html>

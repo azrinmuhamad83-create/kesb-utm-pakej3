@@ -1,0 +1,232 @@
+[
+  {
+    "trade": "KERJA AWALAN, PENYERAHAN RUANG & PERLINDUNGAN [MS-01]",
+    "aktiviti": [
+      {"kod":"1.1","aktiviti":"Semakan dokumen sebelum mula: Construction Plan, senarai subkontraktor, bon, insurans dan CP-QC","kriteria":"Prelim 3.0: dikemukakan dalam 14 hari selepas SST (24/08/2026); senarai subkontraktor dan Program Kerja diluluskan S.O. sebelum kerja di tapak (SST para 12); bon RM454,533.75 dan polisi insurans disediakan sebelum kerja (SST para 4).","rujukan":"BQ A Prelim 3.0 (i)-(iv); SST para 4, 12","kekerapan":"Sekali; kemas kini bila berubah","rekod":"Surat iringan + KESB-QF-15","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.2","aktiviti":"Tinjauan bersama (joint survey) dan penyerahan ruang daripada UTM mengikut fasa","kriteria":"Ruang, aset dan kecacatan sedia ada direkod dengan foto; senarai aset UTM ditandatangani UTM dan KESB.","rujukan":"BQ A Preamble 34.1-34.3; Lampiran Preamble/1; Preamble 32.3","kekerapan":"Setiap ruang sebelum kerja","rekod":"KESB-QF-06 Penyerahan Ruang","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"1.3","aktiviti":"Pengesanan servis sedia ada (elektrik, data, paip, pengesan kebakaran) sebelum roboh/korek","kriteria":"Laluan kabel dikenal pasti sebelum bekalan diputuskan; servis ditanda dan dilindungi.","rujukan":"BQ A Preamble 5.1; BQ E nota V","kekerapan":"Setiap ruang","rekod":"KESB-QF-02 + lakaran servis","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.4","aktiviti":"Pemasangan penghadang sementara dan perlindungan kemasan/peralatan sedia ada","kriteria":"Jenis IV plywood 9 mm (dalam bangunan) atau Jenis V polietilena 0.25 mm (ubah suai kecil); mesin dan perabot sedia ada dilindungi.","rujukan":"BQ A Prelim 18.0, Appendix A/4; BQ B nota A; nota pelan S-FKM","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.5","aktiviti":"Tinjauan bahan mengandungi asbestos sebelum roboh siling/partition lama","kriteria":"[PERLU SAHKAN: keperluan tinjauan asbestos dengan S.O.; tidak disebut dalam BQ].","rujukan":"Semakan BQ KESB","kekerapan":"Setiap blok sebelum roboh","rekod":"Laporan tinjauan","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.6","aktiviti":"Sambungan air dan elektrik sementara daripada UTM; janakuasa","kriteria":"Kelulusan S.O. sebelum sambungan; janakuasa dengan langkah keselamatan; lampu minyak tanah dilarang.","rujukan":"BQ A Prelim 5.0","kekerapan":"Setiap sambungan","rekod":"Surat kelulusan S.O.","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.7","aktiviti":"Tanda amaran dan lampu di kawasan kerja","kriteria":"Dipasang sebelum kerja dan diselenggara.","rujukan":"BQ A Prelim 20.0","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.8","aktiviti":"Permit kerja panas (kimpalan, brazing paip refrigeran, potong logam)","kriteria":"Permit diluluskan SSS sebelum kerja; pemadam api tersedia di tapak (Prelim 17.0).","rujukan":"Cadangan KESB; semakan BQ KESB; Prelim 17.0","kekerapan":"Setiap kerja panas","rekod":"KESB-QF-12 Permit Kerja Panas","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.9","aktiviti":"Permit masuk ruang siling (ruang terkurung) dan ujian udara","kriteria":"Ujian udara sebelum masuk; sistem permit masuk digunakan.","rujukan":"BQ A Prelim 19.0","kekerapan":"Setiap kemasukan","rekod":"KESB-QF-18 Permit Ruang Terkurung","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.10","aktiviti":"Rekod harian tapak dalam Site Diary UTM","kriteria":"Diisi setiap hari kerja oleh Site Supervisor dan ditandatangani Pengurus Projek; disemak/ditandatangani wakil S.O.; maklumat selaras dengan Log Isu Pengguna, Daftar RFA dan senarai pekerja harian; disimpan di pejabat tapak.","rujukan":"Format Site Diary UTM [PERLU SAHKAN]; CP-QC Seksyen 5 & 8.4","kekerapan":"Harian","rekod":"Site Diary UTM","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.11","aktiviti":"Pembersihan harian ruang kerja dan laluan pengguna; keadaan tong RoRo dan stor buangan terjadual","kriteria":"Ruang kerja dibersihkan dan sisa dibawa ke tong RoRo setiap hari kerja; tong RoRo bernama KESB ikut format UTM; buangan terjadual tidak bercampur dengan sisa am; koridor, tangga dan tandas pengguna bebas sisa/habuk; tong RoRo bertutup.","rujukan":"BQ A Prelim 22.0, 24.0; CP-QC Seksyen 8.6; Peraturan Buangan Terjadual 2005","kekerapan":"Harian; stor buangan terjadual diperiksa mingguan","rekod":"Site Diary UTM; KESB-QF-22","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"1.12","aktiviti":"Makluman kepada pengguna melalui group WhatsApp blok: notis kerja dan makluman isu oleh admin group","kriteria":"Notis kerja dihantar sebelum kerja. Bagi isu yang menjejaskan pengguna, makluman menyatakan lokasi, isu, kesan, tindakan, jangkaan masa selesai dan no. ISU; dihantar sekurang-kurangnya pada hari yang sama dengan makluman susulan apabila selesai.","rujukan":"BQ A Preamble 17.0, 25.0, 29.0; CP-QC Seksyen 8.4","kekerapan":"Setiap notis kerja / setiap isu","rekod":"KESB-QF-29; tangkap layar dalam Log Isu Pengguna","titik":"R","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade": "KERJA ROBOH, TANGGAL & ALIH [MS-01]",
+    "aktiviti": [
+      {"kod":"2.1","aktiviti":"Semakan method statement perobohan MS-01 dan permit kerja","kriteria":"Mematuhi MS 2318:2010 dan OSHA 1994; diluluskan S.O.","rujukan":"BQ A Appendix A/1 no. 24 & 26; Prelim 3.0(ii)","kekerapan":"Sekali setiap blok","rekod":"KESB-QF-15","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.2","aktiviti":"Penanggalan peralatan M&E sedia ada (hawa dingin, kelengkapan kebakaran, exhaust fan, lampu, soket, DB)","kriteria":"Ditanggal tanpa merosakkan; refrigeran dipam turun (pump down) ke unit luar sebelum paip diputuskan; dilabel ikut ruang; diserah/dipindah ke lokasi UTM dengan Gate Pass bertulis.","rujukan":"BQ D item 1.1; BQ E bahagian A; Preamble 32.3; CP-QC Seksyen 8.6","kekerapan":"Setiap ruang","rekod":"KESB-QF-14 Serahan Aset + Gate Pass","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.3","aktiviti":"Penanggalan dan serahan WiFi AP dan sistem AV","kriteria":"Diserah kepada UTM dalam keadaan baik; kerosakan semasa tanggal ditanggung kontraktor.","rujukan":"BQ E bahagian A","kekerapan":"Setiap unit/lot","rekod":"KESB-QF-14","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.4","aktiviti":"Pengalihan dan pemasangan semula peralatan sedia ada (speaker, CCTV, rak, roller blind)","kriteria":"Kefungsian diperiksa sebelum ditanggal; peralatan dilindungi dan dipasang semula berfungsi seperti asal.","rujukan":"BQ E nota VII; nota pelan S-FKM","kekerapan":"Setiap item","rekod":"KESB-QF-14 (status sebelum/selepas)","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.5","aktiviti":"Alih dan susun semula perabot sedia ada (FKM)","kriteria":"Perabot dilindungi; keadaan direkod sebelum/selepas; disusun semula ikut arahan UTM.","rujukan":"BQ B (harga pukal FKM)","kekerapan":"Setiap ruang","rekod":"KESB-QF-14","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.6","aktiviti":"Pembuangan sisa roboh dan binaan; pengasingan buangan terjadual","kriteria":"Sisa roboh dibawa keluar ke tapak dibenarkan PBT sekurang-kurangnya 2 kali seminggu melalui tong RoRo bernama KESB; buangan terjadual diasingkan dan dilupus oleh kontraktor berlesen JAS dengan dokumen pengangkutan; logam/kabel diasingkan untuk kitar semula.","rujukan":"BQ A Prelim 22.0, 24.0; BQ B item 1.x.1.1; BQ E item 1; Peraturan Buangan Terjadual 2005","kekerapan":"Mingguan (minimum 2 kali seminggu bagi sisa roboh)","rekod":"KESB-QF-22 Rekod Pelupusan; tiket tapak pelupusan/RoRo; dokumen pengangkutan","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"2.7","aktiviti":"Pemeriksaan keadaan selepas roboh/tanggal sebelum trade berikutnya","kriteria":"Kawasan bersih; servis dikekalkan selamat dan berlabel; tiada kerosakan pada struktur/kemasan yang dikekalkan.","rujukan":"MS-01 langkah 10","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade": "DINDING & PARTITION (P3-P12) [MS-05]",
+    "aktiviti": [
+      {"kod":"3.1","aktiviti":"Kelulusan bahan: cement board, papan gipsum, kaca tempered, panel akustik, kerangka M.S hollow","kriteria":"Tersenarai IKRAM QA/SIRIM QA atau diuji IKRAM/SIRIM; katalog dan sampel diluluskan S.O.","rujukan":"BQ A Preamble 16.1-16.2; BQ B nota C","kekerapan":"Setiap jenis bahan","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"3.2","aktiviti":"Pemasangan contoh / ruang pertama – partition dan dinding","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"3.3","aktiviti":"Pemeriksaan penandaan dan kerangka sebelum dipapan","kriteria":"Lokasi ikut pelan; kerangka M.S hollow anti-karat + gloss; P12: RHS 75x50 [PERLU SAHKAN: percanggahan P12 S-JK04 vs S-FK13].","rujukan":"S-JK04; S-FK13; semakan lukisan KESB","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.4","aktiviti":"Pemasangan papan lapisan pertama (P6-P7b cement board 12 mm; P10-P11b gipsum 12 mm) + fibrewool","kriteria":"Ikut jadual kemasan.","rujukan":"S-JK04","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.5","aktiviti":"Pemeriksaan servis dalam dinding sebelum papan kedua dipasang (konduit, kotak suis/soket)","kriteria":"Konduit/kotak dipasang dan diuji kesinambungan; kedudukan disahkan dalam mesyuarat koordinasi.","rujukan":"Nota am susun atur E; BQ E nota IV","kekerapan":"Setiap ruang","rekod":"KESB-QF-08 Checklist Pra-tutup","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"3.6","aktiviti":"Pemasangan papan lapisan kedua, kemasan sambungan dan skirting","kriteria":"Sampai siling; mesh tape gentian kaca setiap sambungan; skirting aluminium; kaca tempered ikut jadual.","rujukan":"S-JK04","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.7","aktiviti":"Dinding bata P5/P5a – binaan, exmet dan starter bar sebelum plaster","kriteria":"Bata 114 mm, exmet setiap 4 lapisan + starter bar.","rujukan":"S-JK04","kekerapan":"Setiap lokasi","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.8","aktiviti":"Dinding bata P5/P5a – plaster","kriteria":"Plaster 19 mm dua belah.","rujukan":"S-JK04","kekerapan":"Setiap lokasi","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.9","aktiviti":"Papan tulis kaca P4/P4a dan panel akustik P3/P3a","kriteria":"Kaca tempered minimum 9 mm, back-sprayed, skru SS, marker tray aluminium; MDF berlubang minimum 12 mm / fabrik + mineral wool.","rujukan":"S-JK04","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"3.10","aktiviti":"Blockboard P8 dan jubin dinding P9/P9a","kriteria":"P8 blockboard laminated polyester 18 mm + kerangka M.S hollow; P9 jubin porselin 600x600 / jubin dibuang dan diplaster.","rujukan":"S-JK04","kekerapan":"Setiap lokasi","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"KERJA CAT (DINDING DALAM/LUAR, SILING, PINTU, GRIL, TINGKAP) [MS-09]",
+    "aktiviti":[
+      {"kod":"4.1","aktiviti":"Kelulusan sistem cat dan warna","kriteria":"Sampel/katalog diluluskan; warna mendapat kelulusan Arkitek/UTM.","rujukan":"S-JK01, S-JK04, S-JK05; BQ B nota C","kekerapan":"Setiap jenis/warna","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"4.2","aktiviti":"Penyediaan permukaan (baiki retak, kikis, ampelas)","kriteria":"Permukaan dibaiki, bersih dan kering sebelum sealer.","rujukan":"S-JK04 (P1/P2)","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"4.3","aktiviti":"Panel contoh (mock-up) cat","kriteria":"Diluluskan S.O. dan menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap sistem","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"4.4","aktiviti":"Sapuan cat dalaman P1 / luaran P2","kriteria":"1 wall sealer + 2 emulsion (dalam) / 2 weatherproof (luar); ketebalan filem ikut data pengilang [PERLU SAHKAN].","rujukan":"S-JK04","kekerapan":"Setiap ruang/elevasi","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"4.5","aktiviti":"Cat pintu, gril dan bingkai tingkap","kriteria":"Flush door 1 undercoat + 2 gloss; kayu 2 varnis; logam 1 anti-karat + 2 gloss.","rujukan":"S-JK01, S-JK03, S-JK04/05","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"4.6","aktiviti":"Waranti cat luaran","kriteria":"Waranti pengilang dan mutu kerja 8 tahun dikemukakan.","rujukan":"BQ A Preamble 31.1","kekerapan":"Sekali","rekod":"Sijil waranti","titik":"R","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"LANTAI & KEMASAN (F1-F8A) [MS-07]",
+    "aktiviti":[
+      {"kod":"5.1","aktiviti":"Kelulusan bahan: jubin porselin, terracotta, sistem epoxy, karpet jubin, skirting dan divider strip","kriteria":"Bahan tersenarai IKRAM/SIRIM; sampel dan warna diluluskan Arkitek/UTM.","rujukan":"BQ A Preamble 16.1; S-JK03-S-JK04","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"5.2","aktiviti":"Pemasangan contoh/ruang pertama bagi setiap jenis kemasan (sekurang-kurangnya jubin F1 dan epoxy F2)","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"5.3","aktiviti":"Pemeriksaan selepas tanggal kemasan lama dan penyediaan substrat","kriteria":"Kemasan lama dibuang sepenuhnya; substrat kukuh dan bersih; bagi F2/F2a screed sedia ada dikekalkan dan dibaiki; kod lantai ruang disahkan dengan pelan dan BQ B; kelembapan substrat epoxy ikut had pengilang [PERLU SAHKAN].","rujukan":"S-JK03-S-JK04; BQ B; semakan BQ KESB","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"5.4","aktiviti":"Screed baharu (rendering & relevelling) F1/F1a/F5; render F3/F3a","kriteria":"Ejen ikatan pada papak; bancuhan, ketebalan dan pengawetan ikut spesifikasi kontrak/arahan S.O.; paras siap selaras dengan koridor/ambang pintu; datum ditanda; kerataan dan toleransi ikut spesifikasi kontrak/arahan S.O.","rujukan":"S-JK03 (F1, F1a, F3, F3a, F5)","kekerapan":"Setiap ruang","rekod":"KESB-QF-02 + rekod paras","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"5.5","aktiviti":"Pemasangan jubin porselin F1/F1a dan terracotta F5, skirting 100 mm, divider strip","kriteria":"Ikut jadual kemasan dan susun atur diluluskan; adhesif diluluskan dengan liputan penuh; lebar sambungan/lippage ikut spesifikasi atau arahan S.O.; tiada jubin kosong (hollow)/retak; garis grout lurus; divider strip sama paras jubin siap; skirting 100 mm sejajar sambungan lantai.","rujukan":"S-JK03 (F1, F1a, F5)","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"5.6","aktiviti":"Salutan epoxy F2/F2a: epoxy mortar 4 mm + primer + self-levelling 1 mm + PU top coat UV","kriteria":"Bilangan lapisan dan ketebalan ikut S-JK03; direkod setiap lapisan.","rujukan":"S-JK03 (F2, F2a)","kekerapan":"Setiap lapisan/ruang","rekod":"KESB-QF-02 + rekod ketebalan","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"5.7","aktiviti":"Render F3/F3a, terrazzo F4, gilap jubin sedia ada F6, karpet jubin F8/F8a","kriteria":"F3/F3a render baharu dengan rendering dan relevelling; F4 terrazzo dipulihkan; F6 dicuci/digilap dengan kaedah tidak melelas dan bahan kimia diluluskan; F8/F8a 500x500x6.5 mm multi-level loop + skirting PVC 70 mm dengan kelulusan UTM.","rujukan":"S-JK03 (F3-F8), S-JK04 (F8a); BQ B","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"5.8","aktiviti":"Servis tertanam sebelum screed ditutup: floor box, konduit kuasa/data, floor trap","kriteria":"Dipasang ikut lukisan elektrik/ICT, ditanda dan diuji kesinambungan; kedudukan disahkan Penyelaras M&E dan H&Z; difoto sebelum screed.","rujukan":"Lukisan E-FK/E-FKM; MS-07 Seksyen 6.1; Preamble 20.1-20.2","kekerapan":"Setiap ruang sebelum screed","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"}
+    ]
+  },
+  {
+    "trade":"KALIS AIR POLYUREA (F9) [MS-08]",
+    "aktiviti":[
+      {"kod":"6.1","aktiviti":"Kelulusan sistem Purea Prime + Quartz 0.5, Purea-SA, Spartic-HA","kriteria":"Data pengilang dan laporan ujian makmal bertauliah; pemasang bertauliah pengilang.","rujukan":"S-JK04; BQ A Prelim 13.0","kekerapan":"Sekali","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"6.2","aktiviti":"Pemasangan contoh/ruang pertama – polyurea F9","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"6.3","aktiviti":"Penyediaan permukaan dan pembaikan expansion joint","kriteria":"Permukaan bersih/kering; jalur pemisah: backer rod closed-cell maksimum 50 mm + primer + sealant self-levelling.","rujukan":"S-JK04, S-JK05 (EJ)","kekerapan":"Setiap kawasan","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"6.4","aktiviti":"Semburan polyurea","kriteria":"2 mm @ 2.2 kg/m²; 2 lapis UV coat @ 0.3 kg/m²/lapis; rekod penggunaan bahan setiap kawasan.","rujukan":"S-JK04","kekerapan":"Setiap kawasan","rekod":"KESB-QF-05 Rekod Ujian (ketebalan/penggunaan)","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"6.5","aktiviti":"Ujian takungan air (flood test)","kriteria":"[PERLU SAHKAN: tempoh dan kaedah ujian dengan S.O.; tidak dinyatakan dalam BQ].","rujukan":"Semakan BQ KESB","kekerapan":"Setiap kawasan","rekod":"KESB-QF-05","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"6.6","aktiviti":"Waranti kalis air","kriteria":"Waranti pengilang dan mutu kerja 5 tahun.","rujukan":"BQ A Preamble 31.1","kekerapan":"Sekali","rekod":"Sijil waranti","titik":"R","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"SILING (C1-C5A) [MS-06]",
+    "aktiviti":[
+      {"kod":"7.1","aktiviti":"Kelulusan bahan: papan gipsum 600x600x9 mm, tee aluminium, panel akustik, plasterglass","kriteria":"IKRAM/SIRIM; sampel diluluskan.","rujukan":"S-JK05; BQ A Preamble 16.1","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"7.2","aktiviti":"Pemasangan contoh/ruang pertama – siling gantung","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"7.3","aktiviti":"Pemeriksaan rangka gantung (hanger wire / steel band hanger, tee)","kriteria":"Paras dan ketinggian ikut pelan siling (contoh C2a 3.0 m di S-FK12).","rujukan":"S-JK05; pelan siling S-FK/S-FKM","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"7.4","aktiviti":"Pemeriksaan pra-tutup siling: paip refrigeran, kondensat, ducting, kabel, detector, lampu, bukaan skrin projektor","kriteria":"Semua servis siap dipasang, diuji (tekanan/IR) dan diselaraskan; tiada laluan bertindih.","rujukan":"BQ A Preamble 20.2; M-003","kekerapan":"Setiap ruang","rekod":"KESB-QF-08 Checklist Pra-tutup (ditandatangani Penyelaras M&E)","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"7.5","aktiviti":"Pemasangan papan, manhole dan lubang skrin projektor 150 x 2400 mm","kriteria":"Manhole siling disediakan untuk penyelenggaraan; ikut jadual kemasan.","rujukan":"S-JK05","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"7.6","aktiviti":"Kemasan siling: 1 sealer + 2 emulsion; cat papak konkrit","kriteria":"Ikut jadual kemasan S-JK05; warna diluluskan [PERLU SAHKAN: kod C3/C4 berbeza antara BQ dan lukisan].","rujukan":"S-JK05","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"PINTU, GRIL & IRONMONGERY (D1-D18, G1) [MS-10]",
+    "aktiviti":[
+      {"kod":"8.1","aktiviti":"Kelulusan pintu, kerangka, ironmongery dan shop drawing","kriteria":"Katalog dan sampel aksesori mematuhi piawaian SIRIM; shop drawing (RFA) dikemukakan 1 bulan sebelum kerja.","rujukan":"BQ B nota C; BQ A Prelim 11.0","kekerapan":"Setiap jenis","rekod":"RFA (bahan & shop drawing)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"8.2","aktiviti":"Pintu kalis api 1 jam D14/D14a: semakan sijil","kriteria":"Sijil BOMBA bagi set pintu kalis api 1 jam (daun, jamb zincalume, engsel SS minimum 4, closer, lockset).","rujukan":"S-JK03","kekerapan":"Setiap jenis pintu","rekod":"RFA (bahan) + sijil BOMBA","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"8.3","aktiviti":"Pemasangan contoh/ruang pertama – pintu dan ironmongery","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"8.4","aktiviti":"Pemasangan kerangka dan daun pintu","kriteria":"Saiz 900x2100 / 1500x2100; tegak dan aras; engsel minimum 3/4/6/8 unit ikut jenis.","rujukan":"S-JK01-S-JK03","kekerapan":"Setiap pintu","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"8.5","aktiviti":"Ujian fungsi ironmongery (closer, lockset, flush bolt, roller shutter bermotor)","kriteria":"Beroperasi lancar; roller shutter: servo brake, thermal protector, limit switch berfungsi.","rujukan":"S-JK03","kekerapan":"Setiap pintu","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"8.6","aktiviti":"Gril G1/G1a M.S hollow","kriteria":"1 anti-karat + 2 gloss; gril sedia ada dikikis dan dicat semula.","rujukan":"S-JK03","kekerapan":"Setiap lokasi","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"TINGKAP (W1-W7A) [MS-10]",
+    "aktiviti":[
+      {"kod":"9.1","aktiviti":"Kelulusan tingkap aluminium Brown Anodized, kaca 5 mm bertinted, tinted sticker","kriteria":"Katalog/sampel diluluskan; IKRAM/SIRIM.","rujukan":"S-JK04-S-JK05; BQ B nota C","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"9.2","aktiviti":"Pemasangan contoh/ruang pertama – tingkap aluminium","kriteria":"Diluluskan S.O. sebelum kerja penuh; menjadi standard perbandingan.","rujukan":"BQ A Prelim 12.0-13.0","kekerapan":"Sekali setiap jenis","rekod":"KESB-QF-02 + foto","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"9.3","aktiviti":"Pembukaan dinding blok untuk tingkap baharu (W6b) dan lintol","kriteria":"Lintol r.c. dipasang [PERLU SAHKAN: butiran lintol; lukisan C&S tiada].","rujukan":"Semakan lukisan KESB","kekerapan":"Setiap bukaan","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"9.4","aktiviti":"Pemasangan tingkap baharu W6-W7a","kriteria":"Tegak, kedap; sealant sekeliling; bukaan beroperasi.","rujukan":"S-JK05","kekerapan":"Setiap tingkap","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"9.5","aktiviti":"Tingkap sedia ada W1-W5: cuci, cat, tinted sticker","kriteria":"Ikut jadual kemasan.","rujukan":"S-JK04-S-JK05","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"BUMBUNG ACP, KERJA LOGAM & KERJA KONKRIT KECIL [MS-14]",
+    "aktiviti":[
+      {"kod":"10.1","aktiviti":"Butiran struktur bumbung RF1, papak konkrit G25 dan longkang r.c.","kriteria":"[PERLU SAHKAN: lukisan jurutera 'to engr's detail' belum ada].","rujukan":"S-JK03, S-JK05; semakan lukisan KESB","kekerapan":"Sekali","rekod":"Surat pertanyaan kepada S.O.","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"10.2","aktiviti":"Pemeriksaan tetulang papak sebelum konkrit","kriteria":"BRC A8 + starter bar; lean concrete 50 mm; crusher run 150 mm dipadatkan; papak 100 mm.","rujukan":"S-JK03","kekerapan":"Setiap tuangan","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"10.3","aktiviti":"Penuangan konkrit Gred 25","kriteria":"[PERLU SAHKAN: jenis ujian (slump/kiub) dan kekerapan ikut MS/BS – Preamble 1.7(h)].","rujukan":"S-JK03; BQ A Preamble 1.7(h)","kekerapan":"Setiap tuangan","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"10.4","aktiviti":"Bumbung ACP 4 mm + struktur keluli + flashing (Blok P23); railing RL1","kriteria":"Plat MS 4 mm; RL1 MS 50x50x2.3 mm tinggi 900 mm; anti-karat; kedap air.","rujukan":"S-JK05; BQ B (RF1)","kekerapan":"Setiap lokasi","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"LAB MODULAR & PERABOT BINA DALAM (M1-M3B, B1-B2B, PANTRI) [MS-11]",
+    "aktiviti":[
+      {"kod":"11.1","aktiviti":"Shop drawing lab modular dan perabot terbina","kriteria":"Diluluskan UTM sebelum fabrikasi; dimensi disahkan di tapak.","rujukan":"S-JK06-S-JK18; BQ A Prelim 11.0","kekerapan":"Setiap jenis","rekod":"RFA (shop drawing)","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"11.2","aktiviti":"Kelulusan bahan: worktop solid cast epoxy resin, laminate ESD, solid surface, kabinet aluminium","kriteria":"Sampel dan data pengilang diluluskan.","rujukan":"S-JK06-S-JK18","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"11.3","aktiviti":"Pemeriksaan di kilang/semasa penghantaran","kriteria":"Sepadan dengan shop drawing diluluskan; tiada kerosakan.","rujukan":"S-JK06-S-JK18","kekerapan":"Setiap penghantaran","rekod":"KESB-QF-03 Penerimaan Bahan","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"11.4","aktiviti":"Pemasangan dan antara muka servis (sink, bottle trap, paip, trunking elektrik, service column)","kriteria":"Leveller 4 penjuru diaras; paip UPVC ke saluran sedia ada tanpa bocor; trunking elektrik diuji.","rujukan":"S-JK06-S-JK11","kekerapan":"Setiap unit","rekod":"KESB-QF-02 + KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"11.5","aktiviti":"Ujian fungsi laci, engsel dan sink","kriteria":"Runner full-extension, engsel 169° berfungsi; sink tiada bocor.","rujukan":"S-JK06-S-JK13","kekerapan":"Setiap unit","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"PETANDA NAMA (SP01, SP02) [MS-11]",
+    "aktiviti":[
+      {"kod":"12.1","aktiviti":"Kelulusan sampel dan senarai teks petanda","kriteria":"SP01 akrilik 5 mm, maroon, Trebuchet MS; SP02 akrilik 3 mm; senarai teks sebenar disahkan UTM.","rujukan":"S-JK19; semakan lukisan KESB","kekerapan":"Sekali","rekod":"RFA (bahan)","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"12.2","aktiviti":"Pemasangan petanda","kriteria":"Kedudukan ikut susun atur S-JK19; skru 6 mmØ.","rujukan":"S-JK19","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"PERABOT LEPAS (BQ C) [MS-13]",
+    "aktiviti":[
+      {"kod":"13.1","aktiviti":"Kelulusan sampel perabot (kerusi, meja, almari, roller blind)","kriteria":"Sampel sebenar setiap jenis diluluskan; warna mendapat kelulusan Arkitek/UTM.","rujukan":"P-JP01-P-JP14; BQ C","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"13.2","aktiviti":"Pemeriksaan penghantaran","kriteria":"Kuantiti ikut BQ C; dimensi dalam toleransi ±5%; foam PU minimum 40 kg/m³; beban kerusi minimum 100 kg; plywood 18/25 mm + HPL, ABS edge 2 mm.","rujukan":"P-JP01, P-JP05, P-JP11; BQ C","kekerapan":"Setiap penghantaran","rekod":"KESB-QF-03 Penerimaan Bahan","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"13.3","aktiviti":"Susun atur dan pemasangan","kriteria":"Ikut pelan susun atur P-FK/P-FKM; roller blind ikut ukuran tingkap BQ C.","rujukan":"P-FK01-P-FK10; P-FKM01-P-FKM18","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"HAWA DINGIN SPLIT R32 & PENGUDARAAN [MS-02]",
+    "aktiviti":[
+      {"kod":"14.1","aktiviti":"Kelulusan unit, paip tembaga, penebat Armaflex, starter panel dan shop drawing","kriteria":"Kapasiti ikut INV-01..04/BQ D; refrigeran R32 [PERLU SAHKAN: R410a juga disebut dalam BQ D2 E04 item 2.3 dan INV].","rujukan":"BQ D bahagian 2; M-001; INV-01..04","kekerapan":"Setiap jenis","rekod":"RFA (bahan & shop drawing)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"14.2","aktiviti":"Penandaan lokasi unit dalam/luar, laluan paip dan coring","kriteria":"Disahkan di tapak (lukisan panduan sahaja); tiada pemotongan tetulang/servis tersembunyi.","rujukan":"M-FK/M-FKM; BQ D nota c","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.3","aktiviti":"Pemasangan paip refrigeran dan penebat","kriteria":"Paip tembaga bertebat Armaflex; saiz paip [PERLU SAHKAN: saiz cecair/sedutan M-001 kelihatan terbalik].","rujukan":"M-001; semakan lukisan KESB","kekerapan":"Setiap sistem","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.4","aktiviti":"Ujian tekanan nitrogen, vakum dan kebocoran sebelum tutup siling","kriteria":"[PERLU SAHKAN: tekanan dan tempoh ujian tidak dinyatakan dalam BQ; ikut JKR 20800-0257-25/data pengilang].","rujukan":"Semakan BQ KESB; JKR 20800-0257-25","kekerapan":"Setiap sistem","rekod":"KESB-QF-05","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"14.5","aktiviti":"Paip kondensat","kriteria":"Kecerunan minimum 1/100; disembunyikan dalam slab/dinding atau trunking PVC; dilepaskan ke floor trap/longkang.","rujukan":"M-001, M-002","kekerapan":"Setiap unit","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.6","aktiviti":"Pendawaian mata hawa dingin dan starter panel","kriteria":"Kabel ikut BQ D bahagian 2; kontaktor starter 125% kadaran motor; ECC = saiz kabel fasa.","rujukan":"BQ D bahagian 2; M-001","kekerapan":"Setiap unit","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.7","aktiviti":"Borang ujian elektrik A/C kepada BPA","kriteria":"Diluluskan BPA sebelum bekalan disambung.","rujukan":"M-001 nota 5","kekerapan":"Setiap sistem","rekod":"Borang ujian elektrik","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.8","aktiviti":"Pengujiterimaan (T&C) unit – ditandatangani S.O.","kriteria":"Suhu dan arus beroperasi direkod; tiada bunyi/getaran luar biasa; kriteria suhu bilik [PERLU SAHKAN].","rujukan":"BQ D bahagian 2 & 4","kekerapan":"Setiap unit","rekod":"KESB-QF-11 Laporan T&C","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"14.9","aktiviti":"Unit sedia ada Blok E03: rekod keadaan, buka, servis dan pasang semula","kriteria":"Keadaan dan prestasi direkod sebelum ditanggal dan selepas dipasang semula; tanggungjawab prestasi [PERLU SAHKAN].","rujukan":"BQ D2 Blok E03; semakan BQ KESB","kekerapan":"Setiap unit","rekod":"KESB-QF-14 (sebelum/selepas) + KESB-QF-11","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"14.10","aktiviti":"AHU double skin 150,000 btu/hr Blok E04: pengangkatan, sokongan dan ducting","kriteria":"Pelan angkat dan sokongan diluluskan [PERLU SAHKAN: butiran struktur]; refrigeran [PERLU SAHKAN: R410a atau R32].","rujukan":"BQ D2 Blok E04; semakan BQ KESB","kekerapan":"Sekali","rekod":"Surat iringan + KESB-QF-15 (method statement); KESB-QF-02","titik":"H","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"EXHAUST FAN & PENGUDARAAN MEKANIKAL [MS-02]",
+    "aktiviti":[
+      {"kod":"15.1","aktiviti":"Kelulusan exhaust fan, axial fan 200 mm, ducting","kriteria":"Data pengilang diluluskan.","rujukan":"BQ D bahagian 2 (exhaust fan); INV-02..04","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"15.2","aktiviti":"Bukaan dinding/tingkap/siling dan pemasangan frame, grille, automatic shutter","kriteria":"Bukaan dibaik pulih sepadan kemasan asal; kedap cuaca.","rujukan":"BQ D bahagian 2 (exhaust fan); M-001","kekerapan":"Setiap unit","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"15.3","aktiviti":"Ujian fungsi","kriteria":"Kipas dan shutter beroperasi; arah aliran betul.","rujukan":"BQ D bahagian 4","kekerapan":"Setiap unit","rekod":"KESB-QF-11","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"PENCEGAH KEBAKARAN (DETECTOR, LAMPU KECEMASAN, TANDA KELUAR) [MS-04]",
+    "aktiviti":[
+      {"kod":"16.1","aktiviti":"Kelulusan detector, lampu kecemasan dan tanda KELUAR","kriteria":"Serasi dengan panel sedia ada (conventional/addressable); bateri 3 jam.","rujukan":"BQ D item 3.1-3.2; M-004","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"16.2","aktiviti":"Pengasingan sementara zon pengesan semasa kerja (permit harian)","kriteria":"Kebenaran pengurusan bangunan UTM (bukan S.O.); zon dipulihkan pada akhir hari kerja.","rujukan":"Semakan BQ KESB","kekerapan":"Setiap hari kerja","rekod":"KESB-QF-19 Log Pengasingan Zon","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"16.3","aktiviti":"Pemasangan detector dan pendawaian signal ke panel sedia ada","kriteria":"Mengikut zon asal; pendawaian 2 x 1.5 mm² untuk lampu kecemasan/KELUAR dari DB lampu.","rujukan":"BQ D item 3.1-3.2","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"16.4","aktiviti":"Ujian fungsi detector dan tempoh bateri lampu kecemasan","kriteria":"Setiap detector mencetuskan isyarat di panel zon betul; lampu menyala 3 jam [PERLU SAHKAN: penyaksian BOMBA].","rujukan":"M-004; BQ D item 4.1","kekerapan":"Setiap peranti","rekod":"KESB-QF-11","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"ELEKTRIK – DB, KABEL SUB-UTAMA & PENDAWAIAN [MS-03, MS-12]",
+    "aktiviti":[
+      {"kod":"17.1","aktiviti":"Semakan kompetensi: Orang Kompeten PW4 (3 fasa) dengan Endorsan Pengujian","kriteria":"Sijil dihantar kepada Bahagian Elektrik UTM sebelum kerja dimulakan.","rujukan":"BQ E nota IV","kekerapan":"Sekali + bila bertukar personel","rekod":"Salinan sijil ST","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"17.2","aktiviti":"Pengesahan lokasi titik lampu, SSO, suis, AV dan IT dalam mesyuarat koordinasi","kriteria":"Lokasi indikatif disahkan Klien/Perunding sebelum pemasangan.","rujukan":"Nota am susun atur E","kekerapan":"Setiap ruang","rekod":"Minit mesyuarat + lakaran ditandatangani","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"17.3","aktiviti":"Skematik DB diluluskan bagi ruang tanpa skematik dan antara muka DB hawa dingin/SPD","kriteria":"[PERLU SAHKAN: E-FKM32 hilang; tiada skematik E04-P23; DB A/C 'supply by others'; SPD 'by SPD supplier'; E-FK05 bertajuk VETL] – surat pertanyaan kepada S.O. sebelum DB dipesan.","rujukan":"Semakan lukisan KESB","kekerapan":"Setiap blok","rekod":"Surat pertanyaan; RFA (shop drawing/skematik)","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"17.4","aktiviti":"Kelulusan DB, MCCB/MCB/RCCB, SPD, kabel, konduit/trunking GS","kriteria":"Kadaran ikut skematik (contoh MCCB 80A/63A TPN, RCCB 40A 30 mA SSO, 25A 100 mA lampu, SPD Type 2); IKRAM/SIRIM.","rujukan":"E-FK05 skematik; BQ E bahagian F","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"17.5","aktiviti":"Permit pemutusan bekalan dan pengenalpastian laluan kabel hidup","kriteria":"Laluan kabel dikenal pasti sebelum pemutusan; permit kerja elektrik diluluskan.","rujukan":"BQ E nota V","kekerapan":"Setiap pemutusan","rekod":"KESB-QF-17 Permit Kerja Elektrik","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"17.6","aktiviti":"Pemasangan konduit terbenam sebelum plaster/tutup","kriteria":"Pendawaian TERBENAM; permukaan hanya dengan kelulusan; GS untuk elektrik, uPVC hentaman tinggi untuk ICT/AV.","rujukan":"BQ E nota IV","kekerapan":"Setiap ruang","rekod":"KESB-QF-08 Checklist Pra-tutup","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"17.7","aktiviti":"Penarikan kabel sub-utama dan tap-off pada busbar/riser (IPC)","kriteria":"4x25 / 4x16 mm² + cpc ikut skematik; IPC keterusan elektrik sempurna.","rujukan":"E-FK05; BQ E bahagian G item 13","kekerapan":"Setiap litar","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"17.8","aktiviti":"Ujian penebatan, kalibrasi EF/OC (IDMT) dan ELR","kriteria":"Keputusan diterima sebelum pentenagaan; laporan bertulis dan bergambar disahkan orang kompeten berdaftar; nilai ikut LS-1 [PERLU SAHKAN: nilai minimum].","rujukan":"BQ E bahagian G item 1.1-1.3; LS-1","kekerapan":"Semua pepasangan","rekod":"KESB-QF-05 + laporan ujian","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"17.9","aktiviti":"Ujian kesinambungan dan RCCB","kriteria":"[PERLU SAHKAN: tidak disebut secara khusus dalam BQ – ikut LS-1].","rujukan":"Semakan BQ KESB","kekerapan":"Setiap litar","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"17.10","aktiviti":"Baik pulih dan cat semula selepas coring/potong oleh trade elektrik","kriteria":"Kemasan sepadan dengan kemasan asal.","rujukan":"BQ E nota IV, V","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"ELEKTRIK – LAMPU, KIPAS, SUIS & SOKET [MS-12]",
+    "aktiviti":[
+      {"kod":"18.1","aktiviti":"Sampel lampu LED","kriteria":"Sampel setiap jenis diluluskan; jangka hayat > 50,000 jam.","rujukan":"BQ E bahagian C item 1.1-1.5","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"H","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"18.2","aktiviti":"Pemasangan mata lampu dan soket","kriteria":"Lampu 2 x 1.5 mm² + cpc; SSO 2 x 2.5 mm² + cpc; MCB/RCCB ikut skematik.","rujukan":"E-FK05; BQ E bahagian B","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"18.3","aktiviti":"Lampu highbay 100W + motorized lifter","kriteria":"Lifter beroperasi; lampu berfungsi.","rujukan":"BQ E bahagian C","kekerapan":"Setiap unit","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"18.4","aktiviti":"Ujian fungsi lampu, kipas, suis dan polariti soket","kriteria":"Semua titik berfungsi; label litar di DB.","rujukan":"BQ E nota VI","kekerapan":"Setiap ruang","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"ICT – DATA & WIFI [MS-12]",
+    "aktiviti":[
+      {"kod":"19.1","aktiviti":"Kelulusan kabel CAT6/CAT6A, WiFi 7 AP, network switch","kriteria":"Data pengilang; sokongan pengilang 5 tahun, NBD replacement.","rujukan":"BQ E bahagian E","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"19.2","aktiviti":"Penarikan dan tamatan kabel data","kriteria":"Dalam uPVC HD; tamatan dan label setiap mata.","rujukan":"BQ E bahagian E item 1-2; BQ E nota IV","kekerapan":"Setiap mata","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"19.3","aktiviti":"Ujian kabel data","kriteria":"Lulus ujian pensijilan [PERLU SAHKAN: standard ujian CAT6/CAT6A].","rujukan":"BQ E bahagian E item 1-2","kekerapan":"Setiap mata","rekod":"KESB-QF-05 + laporan tester","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"19.4","aktiviti":"Penyambungan semula dan ujian fiber optik 6 core SM","kriteria":"Labeling, ujian fiber dan laporan ujian.","rujukan":"BQ E bahagian G item 6-7","kekerapan":"Setiap sambungan","rekod":"KESB-QF-05","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"19.5","aktiviti":"Pemasangan dan konfigurasi WiFi 7 AP dan network switch multigig PoE+","kriteria":"Dikonfigurasi dan diuji capaian; diserah dengan maklumat lesen dan waranti.","rujukan":"BQ E bahagian E","kekerapan":"Setiap unit","rekod":"KESB-QF-11","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"AUDIO VISUAL [MS-12]",
+    "aktiviti":[
+      {"kod":"20.1","aktiviti":"Kelulusan peralatan AV (projektor 4500 lumen, skrin bermotor, speaker, mixer, amplifier, matrix, mikrofon UHF, TV 75\")","kriteria":"Serasi dengan sistem sedia ada UTM; data pengilang diluluskan.","rujukan":"BQ E bahagian D","kekerapan":"Setiap jenis","rekod":"RFA (bahan)","titik":"R","pemeriksaan_bersama_so":"RFA"},
+      {"kod":"20.2","aktiviti":"Pemasangan rak AV 15U, projektor dan skrin","kriteria":"Kedudukan disahkan; lubang skrin siling 150 x 2400 mm sepadan.","rujukan":"BQ E bahagian D; S-JK05","kekerapan":"Setiap ruang","rekod":"KESB-QF-02","titik":"W","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"20.3","aktiviti":"Konfigurasi, pengaturcaraan dan ujian penerimaan pengguna","kriteria":"Semua input/output berfungsi; demonstrasi kepada pengguna fakulti.","rujukan":"BQ E nota VI","kekerapan":"Setiap ruang","rekod":"KESB-QF-11","titik":"W","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  },
+  {
+    "trade":"UJIAN & PENTAULIAHAN, PENYERAHAN RUANG [MS-02 / CP-QC SEKSYEN 14]",
+    "aktiviti":[
+      {"kod":"21.1","aktiviti":"T&C semua servis mekanikal setiap ruang + senarai inventori; ujiterima ditandatangani S.O.","kriteria":"Rekod ujiterima lengkap; bekalan kuasa sementara/janakuasa jika perlu.","rujukan":"BQ D item 4.1; BQ A Prelim 26.0","kekerapan":"Setiap ruang","rekod":"KESB-QF-11","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"21.2","aktiviti":"Pemeriksaan dalaman KESB (snag) sebelum notis siap ruang","kriteria":"Semua NCR ruang ditutup; senarai kecacatan selesai.","rujukan":"CP-QC Seksyen 14","kekerapan":"Setiap ruang","rekod":"KESB-QF-09 Senarai Kecacatan","titik":"H","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"21.3","aktiviti":"Pemeriksaan bersama dan penyerahan ruang kepada UTM","kriteria":"Pengesahan Pelanggan ditandatangani; ruang bersih; aset dikembalikan.","rujukan":"BQ A Preamble 34.1; Prelim 25.0; petak Pengesahan Pelanggan pelan S","kekerapan":"Setiap ruang/fasa","rekod":"KESB-QF-06","titik":"H","pemeriksaan_bersama_so":"Ya"},
+      {"kod":"21.4","aktiviti":"Maklum balas pengguna selepas penyerahan ruang","kriteria":"Borang maklum balas diisi wakil fakulti.","rujukan":"CP-QC Seksyen 2.2 (KPI 8)","kekerapan":"Setiap ruang","rekod":"KESB-QF-20 Maklum Balas Pelanggan","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"21.5","aktiviti":"Lukisan as-built (4 set A3 + .dwg/.pdf) dan manual O&M","kriteria":"Dikemukakan dalam 3 bulan dari CPC.","rujukan":"BQ A Prelim 23.0","kekerapan":"Sekali","rekod":"Surat iringan + KESB-QF-15","titik":"R","pemeriksaan_bersama_so":"Tidak"},
+      {"kod":"21.6","aktiviti":"Sijil waranti (cat 8 tahun, kalis air 5 tahun, ICT 5 tahun, lain-lain)","kriteria":"Lengkap sebelum CPC.","rujukan":"BQ A Preamble 31.1; BQ E bahagian E","kekerapan":"Sekali","rekod":"Fail waranti","titik":"R","pemeriksaan_bersama_so":"Tidak"}
+    ]
+  }
+]

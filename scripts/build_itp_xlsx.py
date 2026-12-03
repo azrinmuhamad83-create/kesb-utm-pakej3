@@ -80,11 +80,14 @@ def main():
         ws.cell(ws.max_row, 2).font = Font(bold=True)
         for a_no, a in enumerate(trade.get("aktiviti", []), start=1):
             point = a.get("titik", "R").upper()
-            ws.append([f"{t_no}.{a_no}", a.get("aktiviti", ""), a.get("kriteria", ""), a.get("rujukan", ""),
+            so_inspection = a.get("pemeriksaan_bersama_so", "")
+            if isinstance(so_inspection, bool):
+                so_inspection = "Ya" if so_inspection else "Tidak"
+            elif so_inspection not in ("Ya", "Tidak", "RFA"):
+                so_inspection = ""
+            ws.append([a.get("kod_itp", f"{t_no}.{a_no}"), a.get("aktiviti", ""), a.get("kriteria", ""), a.get("rujukan", ""),
                        a.get("kekerapan", ""), a.get("rekod", ""), point, a.get("kontraktor", ""),
-                       a.get("so_perunding", ""),
-                       ("Ya" if a["pemeriksaan_bersama_so"] else "Tidak")
-                       if "pemeriksaan_bersama_so" in a else "",
+                       a.get("so_perunding", ""), so_inspection,
                        a.get("catatan", "")])
             style_row(ws, HOLD_FILL if point == "H" else None)
             ws.cell(ws.max_row, 7).alignment = Alignment(horizontal="center", vertical="top")

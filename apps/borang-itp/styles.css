@@ -99,6 +99,11 @@ h1 {
   resize: vertical;
 }
 
+.field textarea:read-only {
+  color: #435967;
+  background: #f0f4f6;
+}
+
 .field input:focus,
 .field textarea:focus,
 .field select:focus {
@@ -194,6 +199,55 @@ h1 {
   background: #eaf3f8;
   font-size: 0.85rem;
   line-height: 1.55;
+}
+
+.criteria-note {
+  margin-top: 10px;
+  border-left: 4px solid #c18b26;
+  border-radius: 4px;
+  padding: 12px 14px;
+  color: #5b4b2d;
+  background: #fff8e9;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.preset-dialog {
+  width: min(560px, calc(100% - 24px));
+  max-width: none;
+  border: 1px solid #c8d4de;
+  border-radius: 12px;
+  padding: 22px;
+  color: #172b3a;
+  box-shadow: 0 16px 48px rgb(22 53 75 / 25%);
+}
+
+.preset-dialog::backdrop {
+  background: rgb(17 35 48 / 55%);
+}
+
+.preset-dialog h2 {
+  margin: 0 0 18px;
+  color: #123b5a;
+  font-size: 1.2rem;
+}
+
+.preset-dialog .field + .field {
+  margin-top: 14px;
+}
+
+.dialog-note {
+  margin: 14px 0 0;
+  color: #526371;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 20px;
 }
 
 .legend {
