@@ -64,6 +64,7 @@ py -3.12 -m pip install openpyxl python-docx pymupdf
 1. Workflow GitHub Actions menerbitkan folder `apps/borang-itp/` sebagai GitHub Pages apabila perubahan ke aplikasi digabungkan ke `main`. Setelah berjaya, buka **Settings → Pages** untuk pautan aplikasi.
 2. Pada Android, pilih **Pasang aplikasi / Add to Home screen** daripada menu pelayar. Pada iPhone/iPad, buka pautan dalam Safari, tekan **Share**, kemudian **Add to Home Screen**.
 3. Borang responsif untuk kegunaan tapak. Draf disimpan setempat dalam pelayar/peranti dan fail aplikasi boleh dicache untuk penggunaan luar talian selepas lawatan pertama.
-4. Gunakan **Muat turun JSON** untuk menyimpan salinan. Import fail terdahulu melalui **Import JSON**; formatnya kekal serasi dengan `output/itp.json` dan `scripts/build_itp_xlsx.py`.
+4. Pilih **Tambah aktiviti daripada Lampiran A**, kemudian pilih trade dan aktiviti ITP Rev. 2. Kriteria penerimaan dan butiran rujukan, kekerapan, rekod serta titik pemeriksaan akan diisi daripada pustaka projek; kriteria dikunci dan penanda `[PERLU SAHKAN]` dikekalkan. Aktiviti sama boleh ditambah berulang untuk ruang berlainan.
+5. Gunakan **Muat turun JSON** untuk menyimpan salinan. Import fail terdahulu melalui **Import JSON**; formatnya kekal serasi dengan `output/itp.json` dan `scripts/build_itp_xlsx.py`.
 
 Penerbitan memerlukan GitHub Actions diaktifkan untuk repo. PWA ini tidak menghantar data borang ke pelayan. Letakkan JSON yang dimuat turun sebagai `output/itp.json` secara manual sebelum menjalankan penjana Excel.
